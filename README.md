@@ -1,3 +1,6 @@
+> **Archived.** This repo is no longer maintained.
+> For Dapr conversation demos, see [dapr-reliable-agentic-systems](https://github.com/diagrid-labs/dapr-reliable-agentic-systems).
+
 # Dapr Conversation API Examples
 
 ![Overview diagram](images/overview.png)
